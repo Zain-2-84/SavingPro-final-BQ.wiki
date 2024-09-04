@@ -24,13 +24,4 @@ Run
 to set your account's default identity.
 Omit --global to set the identity only in this repository.
 
-fatal: unable to auto-detect email address (got 'Zeeshan@DESKTOP-M4OLUCT.(none)')
-
-Zeeshan@DESKTOP-M4OLUCT MINGW64 ~/Desktop (master)
-$ Cem" Zeeshan" Email "Zeekhan1888.3@gmail.com
-
-
-
-
-Zeeshan@DESKTOP-M4OLUCT MINGW64 ~/Desktop (master)
-$
+fatal: unable to auto-detect email address (got 'Zeeshan@DESKTOP-M4OLUCT. (none)')
